@@ -1,0 +1,28 @@
+{
+  "name": "nmiet-event",
+  "version": "1.0.0",
+  "description": "E-commerce platform with cart checkout and Razorpay integration",
+  "scripts": {
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "prisma:migrate": "cd backend && npx prisma migrate dev",
+    "prisma:generate": "cd backend && npx prisma generate",
+    "prisma:studio": "cd backend && npx prisma studio"
+  },
+  "keywords": [
+    "ecommerce",
+    "razorpay",
+    "cart",
+    "checkout"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
